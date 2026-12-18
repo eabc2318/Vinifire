@@ -99,7 +99,7 @@ sequenceDiagram
 ```text
 vinyfire/
 ├── .github/
-│   └── worklows/
+│   └── workflows/
 ├── docs/
 │   └── conception.md
 ├── src/

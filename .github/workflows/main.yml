@@ -1,0 +1,20 @@
+name: Main Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  ci:
+    uses: ./.github/workflows/ci.yml
+
+  cd:
+    needs: ci
+    uses: ./.github/workflows/cd.yml
+    permissions:
+      contents: write
+      id-token: write
+    with:
+      publish_release: true
+      publish_pypi: true
